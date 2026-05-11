@@ -1,0 +1,80 @@
+﻿1. Filtering Numbers
+
+Given a list of integers, use LINQ to return only even numbers.
+
+2. Names Starting with ‘A’
+
+From a list of strings, select names that start with the letter 'A'.
+
+3. Sorting
+
+Sort a list of integers in ascending and descending order.
+
+4. Count Elements
+
+Count how many numbers in a list are greater than 10.
+
+5. First or Default
+
+Retrieve the first number greater than 50. Return default if none exists.
+
+
+
+
+
+6. Select Transformation
+
+Convert a list of names into uppercase using LINQ.
+
+7. Anonymous Types
+
+Given a list of students (Name, Age), select only Name and Age > 18.
+
+8. Group By
+
+Group numbers by even and odd.
+
+9. Distinct Values
+
+Remove duplicates from a list of integers.
+
+10. Join Collections
+
+Join two lists:
+Students (Id, Name)
+Marks (StudentId, Score)
+
+
+
+
+
+
+
+11. Nested Collections
+
+Given a list of departments, each with employees, retrieve all employees.
+
+12. Multiple Conditions
+
+Find students with Age > 18 AND Name starts with 'J'.
+
+13. Order Then By
+
+Sort employees first by Department, then by Salary.
+
+14. Aggregate Function
+
+Find the sum and average of a list of numbers.
+
+15. Custom Projection
+
+Create a new object with Name and Status ("Pass"/"Fail") based on score.
+
+
+
+
+
+
+
+
+
